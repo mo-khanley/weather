@@ -1,0 +1,4 @@
+Sun
+Cloud
+Rain
+Fog
