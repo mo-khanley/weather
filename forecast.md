@@ -6,4 +6,4 @@ Cloudy with a chance of sun. Expected temperature 10.
 
 ## Tomorrow
 
-Morning rainbows followed by light showers.
+Heavy rain followed by light showers.
